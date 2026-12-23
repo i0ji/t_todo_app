@@ -1,0 +1,13 @@
+allowBuilds:
+  '@parcel/watcher': false
+minimumReleaseAgeExclude:
+  - '@vitejs/plugin-react@6.4.0'
+  - minimatch@11.0.1 || 11.0.8
+  - glob@13.0.7 || 14.0.6
+  - parse5@8.1.1
+overrides:
+  glob@>=13.0.5 <=14.0.5: ^14.0.6
+  glob@>=9.0.0 <13.0.7: ^13.0.7
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=7.4.0 <=11.0.7: ^11.0.8
+  parse5@>=7.0.0 <8.1.1: ^8.1.1
